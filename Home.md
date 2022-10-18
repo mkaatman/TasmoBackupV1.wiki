@@ -7,3 +7,5 @@ Ideas for TasmoBackup future
 * Show latest Tasmota version available
 * Bulk actions for update
 * Database migrations
+* Unit tests
+* Tteckster LXC Script
