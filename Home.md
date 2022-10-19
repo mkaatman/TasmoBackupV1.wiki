@@ -9,3 +9,4 @@ Ideas for TasmoBackup future
 * Database migrations
 * Unit tests
 * Tteckster LXC Script
+* Restart device function
