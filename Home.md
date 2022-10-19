@@ -2,6 +2,7 @@ Ideas for TasmoBackup future
 
 * Auto decompile dump to view settings - https://github.com/tasmota/decode-config
 * Diff between two versions - https://github.com/zgrossbart/jdd
+* Diff between two devices
 * Store checksum and only save a backup if the checksum doesn't already exist
 * Separate project into Javascript UI and PHP backend services
 * Show latest Tasmota version available
