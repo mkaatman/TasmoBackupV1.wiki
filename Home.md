@@ -10,3 +10,4 @@ Ideas for TasmoBackup future
 * Unit tests
 * Tteckster LXC Script
 * Restart device function
+* Auto backup before upgrade
