@@ -13,3 +13,29 @@
 * GET /devices/{id}/decodes/{backupId} - Decode a backup
 * POST /devices/discover/mqtt?rangeStart={rangeStart}&rangeEnd={rangeEnd} - Discover by MQTT
 * POST /devices/discover/ip?rangeStart={rangeStart}&rangeEnd={rangeEnd} - Discover by IP
+
+
+Device representation:
+```json
+{
+	"content": [{
+		"devices": [{
+			"id": 1,
+			"name": "Device 1",
+			"type": "tasmota",
+			"ip": "192.168.2.100",
+			"mac": "7C:DF:A1:A0:15:94",
+			"auth": true,
+			"version": "12.1.1.4 (tasmota)",
+			"password": "secret",
+			"backups": [{
+				"id": 1,
+				"date": "2022-10-25T02:41:54.628Z",
+				"version": "12.1.1.3 (tasmota)",
+				"note": "",
+				"filename": "data/backups/vont5/7CDFA1A01594-2022-10-18_18_41_31.dmp"
+			}]
+		}]
+	}]
+}
+```
