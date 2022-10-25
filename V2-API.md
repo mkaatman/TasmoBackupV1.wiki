@@ -4,17 +4,17 @@
 * POST /devices/{id}/backup - Create a backup request for a single device
 * POST /devices/backup - Create a backup request for many devices
 * PUT /devices/{id} - update settings for a device
-* POST /devices/{id} - upgrade firmware for a device
-* POST /devices - upgrade firmware for many device
+* POST /devices/{id}/upgrade - upgrade firmware for a device
+* POST /devices/upgrade - upgrade firmware for many device
 * DELETE /devices/{id} - Delete a device
 * DELETE /devices - Delete many devices
 * DELETE /devices/{id}/backups/{backupId} - Delete a backup
 * DELETE /devices/{id}/backups - Delete many backups
-* POST /devices/{id}/restores/{backupId} - Restore from a backup
-* GET /devices/{id}/downloads/{backupId} - Download a backup
-* GET /devices/{id}/decodes/{backupId} - Decode a backup
-* POST /devices/discover/mqtt?rangeStart={rangeStart}&rangeEnd={rangeEnd} - Discover by MQTT
-* POST /devices/discover/ip?rangeStart={rangeStart}&rangeEnd={rangeEnd} - Discover by IP
+* POST /devices/{id}/restore - Restore from a backup (backup id in body)
+* POST /devices/{id}/download - Download a backup (backup id in body)
+* POST /devices/{id}/decode - Decode a backup (backup id in body)
+* GET /devices/discover/mqtt?rangeStart={rangeStart}&rangeEnd={rangeEnd} - Discover by MQTT
+* GET /devices/discover/ip?rangeStart={rangeStart}&rangeEnd={rangeEnd} - Discover by IP
 
 
 Device representation:
