@@ -28,9 +28,10 @@ Device representation:
 			"auth": true,
 			"version": "12.1.1.4 (tasmota)",
 			"password": "secret",
+                        "created_at": "2022-09-14T09:31:55.253Z",
 			"backups": [{
 				"id": 1,
-				"date": "2022-10-25T02:41:54.628Z",
+				"created_at": "2022-10-25T02:41:54.628Z",
 				"version": "12.1.1.3 (tasmota)",
 				"note": "",
 				"filename": "data/backups/vont5/7CDFA1A01594-2022-10-18_18_41_31.dmp"
