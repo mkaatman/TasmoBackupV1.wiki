@@ -3,7 +3,9 @@
 * POST /devices - Add new (one or many) devices
 * POST /devices/{id}/backup - Create a backup request for a single device
 * POST /devices/backup - Create a backup request for many devices
-* PUT /devices/{id} - update a device
+* PUT /devices/{id} - update settings for a device
+* POST /devices/{id} - upgrade firmware for a device
+* POST /devices - upgrade firmware for many device
 * DELETE /devices/{id} - Delete a device
 * DELETE /devices - Delete many devices
 * DELETE /devices/{id}/backups/{backupId} - Delete a backup
