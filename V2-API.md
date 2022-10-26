@@ -1,20 +1,22 @@
-* GET /devices - fetch all device information
-* GET /devices/{id} - fetch a single device information
+* GET /devices - fetch all devices
 * POST /devices - Add new (one or many) devices
-* POST /devices/{id}/backup - Create a backup request for a single device
-* POST /devices/backup - Create a backup request for many devices
-* PUT /devices/{id} - update settings for a device
-* POST /devices/{id}/upgrade - upgrade firmware for a device
-* POST /devices/upgrade - upgrade firmware for many device
-* DELETE /devices/{id} - Delete a device
 * DELETE /devices - Delete many devices
+* POST /devices/backup - Create a backup request for many devices
+* POST /devices/upgrade - upgrade firmware for many device
+* GET /devices/discover/mqtt?grouptopic={grouptopic}&password={secret} - Discover by MQTT
+* GET /devices/discover/ip?rangeStart={rangeStart}&rangeEnd={rangeEnd}?password=secret - Discover by IP
+
+* GET /devices/{id} - fetch a single device
+* PUT /devices/{id} - update settings for a device
+* DELETE /devices/{id} - Delete a device
+* POST /devices/{id}/backup - Create a backup request for a single device
+* POST /devices/{id}/upgrade - upgrade firmware for a device
 * DELETE /devices/{id}/backups/{backupId} - Delete a backup
 * DELETE /devices/{id}/backups - Delete many backups
 * POST /devices/{id}/restore - Restore from a backup (backup id in body)
 * POST /devices/{id}/download - Download a backup (backup id in body)
 * POST /devices/{id}/decode - Decode a backup (backup id in body)
-* GET /devices/discover/mqtt?rangeStart={rangeStart}&rangeEnd={rangeEnd} - Discover by MQTT
-* GET /devices/discover/ip?rangeStart={rangeStart}&rangeEnd={rangeEnd} - Discover by IP
+
 
 
 Device representation:
