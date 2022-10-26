@@ -5,7 +5,6 @@
 * POST /devices/upgrade - upgrade firmware for many device
 * GET /devices/discover/mqtt?grouptopic={grouptopic}&password={secret} - Discover by MQTT
 * GET /devices/discover/ip?rangeStart={rangeStart}&rangeEnd={rangeEnd}?password=secret - Discover by IP
-
 * GET /devices/{id} - fetch a single device
 * PUT /devices/{id} - update settings for a device
 * DELETE /devices/{id} - Delete a device
