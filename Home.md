@@ -12,3 +12,4 @@ Ideas for TasmoBackup future
 * Tteckster LXC Script
 * Restart device function
 * Auto backup before upgrade
+* Ability to push timezone configs to all devices
