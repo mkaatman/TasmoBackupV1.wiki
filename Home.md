@@ -13,3 +13,4 @@ Ideas for TasmoBackup future
 * Restart device function
 * Auto backup before upgrade
 * Ability to push timezone configs to all devices
+* Bulk commands to all devices
