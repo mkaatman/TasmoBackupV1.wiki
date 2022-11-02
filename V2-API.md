@@ -1,3 +1,5 @@
+https://app.swaggerhub.com/apis/mkaatman7/tasmobackup/1.0.0
+
 * GET /devices - fetch all devices
 * POST /devices - Add new (one or many) devices
 * DELETE /devices - Delete many devices
